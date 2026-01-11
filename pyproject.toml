@@ -1,0 +1,15 @@
+[project]
+name = "movie-recommender"
+version = "0.1.0"
+description = "Content-based Movie Recommendation System using Streamlit"
+requires-python = ">=3.10"
+
+dependencies = [
+    "streamlit",
+    "pandas",
+    "numpy",
+    "scikit-learn",
+    "requests",
+]
+
+[tool.uv]
